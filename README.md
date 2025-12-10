@@ -37,13 +37,14 @@ Fields:
 
 ## 🏗 Tech Stack
 
-| Component | Used |
-|----------|------|
-| Framework | Laravel 10 / 11 |
-| DB | MySQL / MariaDB |
-| Architecture | Service Pattern |
-| Validation | Form Request |
+| Component | Used                           |
+|----------|--------------------------------|
+| Framework | Laravel 11 / 12                |
+| DB | MySQL / PHP ^8.2              |
+| Architecture | Service Pattern                |
+| Validation | Form Request                   |
 | API Format | API Resources + Response Trait |
+
 
 ---
 
