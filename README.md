@@ -51,8 +51,8 @@ Fields:
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-repo-url>
-cd booking-system 
+git clone https://github.com/miladul/booking-system-api.git
+cd booking-system-api 
 ```
 
 ## 2. Install Dependencies
