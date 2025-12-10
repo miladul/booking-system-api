@@ -80,6 +80,11 @@ DB_PASSWORD=
 php artisan migrate
 ```
 
+## 6. Run Development Server
+```angular2html
+php artisan serve
+```
+
 ## 🗂 Time Slot Configuration
 ### Modify available slots in:
 
